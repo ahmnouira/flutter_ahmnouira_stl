@@ -1,7 +1,8 @@
-/// A collection of reusable, themeable Flutter widgets.
+/// Reusable abstract prop contracts for your own Flutter widgets.
 ///
-/// Every widget follows the `App*Stl` naming convention and shares a common
-/// [AppStl] base. See the README for a full overview.
+/// Extend an `App*Stl` contract to inherit its constructor props, then provide
+/// the widget UI in your concrete subclass. These contracts do not prescribe
+/// an implementation or render UI themselves. See the README for examples.
 library;
 
 export 'src/app_alert_stl.dart';
@@ -23,7 +24,6 @@ export 'src/app_filters_stl.dart';
 export 'src/app_label_stl.dart';
 export 'src/app_login_stl.dart';
 export 'src/app_main_tab_stl.dart';
-export 'src/app_password_field_stf.dart';
 export 'src/app_search_button_stl.dart';
 export 'src/app_search_stl.dart';
 export 'src/app_select_stl.dart';

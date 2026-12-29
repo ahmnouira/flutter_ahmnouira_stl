@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart'
+import 'package:flutter/widgets.dart'
     show StatelessWidget, TextEditingController;
 
 /// Contract for a set of authentication fields (e.g. email and password).

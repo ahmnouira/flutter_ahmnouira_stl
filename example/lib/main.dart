@@ -41,51 +41,6 @@ class AppButton extends AppButtonTextStl {
   }
 }
 
-/// A concrete password field. This is a stateful contract, so a [State] is
-/// provided while the props (`onChange`, `placeholder`, `value`, ...) are
-/// inherited.
-class AppPasswordField extends AppPasswordFieldStf {
-  const AppPasswordField({super.key, required super.onChange});
-
-  @override
-  State<AppPasswordFieldStf> createState() => _AppPasswordFieldState();
-}
-
-class _AppPasswordFieldState extends State<AppPasswordFieldStf> {
-  late final TextEditingController _controller;
-  bool _obscure = true;
-
-  @override
-  void initState() {
-    super.initState();
-    _controller = TextEditingController(text: widget.value ?? '');
-  }
-
-  @override
-  void dispose() {
-    _controller.dispose();
-    super.dispose();
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    return TextField(
-      controller: _controller,
-      obscureText: _obscure,
-      onChanged: widget.onChange,
-      decoration: InputDecoration(
-        hintText: widget.placeholder,
-        labelText: widget.showLabel ? (widget.label ?? 'Password') : null,
-        border: const OutlineInputBorder(),
-        suffixIcon: IconButton(
-          icon: Icon(_obscure ? Icons.visibility_off : Icons.visibility),
-          onPressed: () => setState(() => _obscure = !_obscure),
-        ),
-      ),
-    );
-  }
-}
-
 /// A concrete filters widget that inherits `filters`, `selected`, and
 /// `onChanged` from `AppFiltersStl`.
 class AppFilters extends AppFiltersStl {
@@ -165,8 +120,6 @@ class _HomePageState extends State<HomePage> {
             selected: _selected,
             onChanged: (filter) => setState(() => _selected = filter),
           ),
-          const SizedBox(height: 24),
-          AppPasswordField(onChange: (_) {}),
         ],
       ),
     );

@@ -9,6 +9,7 @@ void main() {
     expect(find.text('ahmnouira_stl'), findsOneWidget);
     expect(find.text('Save'), findsOneWidget);
     expect(find.text('All'), findsOneWidget);
-    expect(find.byType(TextField), findsOneWidget);
+    expect(find.text('Active'), findsOneWidget);
+    expect(find.byType(TextField), findsNothing);
   });
 }

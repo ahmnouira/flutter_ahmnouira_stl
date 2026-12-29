@@ -1,8 +1,9 @@
 name: ahmnouira_stl
 description: >-
-  Predefined widget-prop contracts for Flutter. Extend an App*Stl contract to
-  create consistent widgets faster without redefining their props.
-version: 0.0.3
+  Reusable abstract Flutter widget prop contracts for buttons, inputs,
+  navigation, and controls. Extend a contract to inherit common props and
+  implement your own UI.
+version: 0.0.4
 repository: https://github.com/ahmnouira/flutter_ahmnouira_stl
 issue_tracker: https://github.com/ahmnouira/flutter_ahmnouira_stl/issues
 

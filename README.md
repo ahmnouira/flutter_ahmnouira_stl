@@ -14,8 +14,7 @@ repeating boilerplate.
 
 - Typography: `AppTextStl`, `AppTitleStl`, `AppTextColorStl`,
   `AppUpperTextStl`, `AppLabelStl`.
-- Inputs and auth: `AppTextChangeStl`, `AppPasswordFieldStf`,
-  `AppAuthFieldsStl`, `AppLoginStl`.
+- Inputs and auth: `AppTextChangeStl`, `AppAuthFieldsStl`, `AppLoginStl`.
 - Buttons and actions: `AppButtonStl`, `AppButtonTextStl`,
   `AppButtonLoadingStl`, `AppButtonSizeStl`, `AppSearchButtonStl`,
   `AppSubmittingStl`, `AppTapStl`, `AppEditStl`, `AppUdStl`, `AppAlertStl`.
@@ -33,7 +32,7 @@ Add the dependency to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  ahmnouira_stl: ^0.0.3
+  ahmnouira_stl: ^0.0.4
 ```
 
 Then run `flutter pub get`.
@@ -74,15 +73,8 @@ class MyText extends AppTextStl {
 }
 ```
 
-Stateful contracts work the same way, but you provide a `State`:
-
-```dart
-class MyPasswordField extends AppPasswordFieldStf {
-  const MyPasswordField({super.key, required super.onChange});
-  @override
-  State<AppPasswordFieldStf> createState() => _MyPasswordFieldState();
-}
-```
+The package provides prop contracts only; your subclasses decide how to
+render and behave.
 
 ## Contributing
 

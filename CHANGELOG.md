@@ -1,3 +1,9 @@
+## 0.0.4
+
+- Clarify that the package provides prop contracts, not prebuilt UI widgets.
+- Improve the package description and update the README usage guidance.
+- Remove the password-field contract from the public API.
+
 ## 0.0.3
 
 - Add reusable prop contracts for auth fields, buttons, checkbox/dropdown,

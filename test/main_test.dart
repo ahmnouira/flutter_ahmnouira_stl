@@ -111,16 +111,6 @@ void main() {
     });
   });
 
-  group('AppPasswordFieldStf', () {
-    test('predefines password field props', () {
-      const widget = _PasswordField(onChange: _noop);
-      expect(widget.showLabel, isTrue);
-      expect(widget.placeholder, 'Password');
-      expect(widget.label, isNull);
-      expect(widget.value, isNull);
-    });
-  });
-
   group('AppBottomBarStl', () {
     test('predefines navigation props', () {
       const item = AppBottomNavigatorItem(
@@ -252,21 +242,8 @@ void main() {
   });
 }
 
-void _noop(String _) {}
-
 class _Avatar extends AppAvatarStl {
   const _Avatar({required super.avatar, required super.size});
-  @override
-  Widget build(BuildContext context) => const SizedBox.shrink();
-}
-
-class _PasswordField extends AppPasswordFieldStf {
-  const _PasswordField({required super.onChange});
-  @override
-  State<AppPasswordFieldStf> createState() => _PasswordFieldState();
-}
-
-class _PasswordFieldState extends State<AppPasswordFieldStf> {
   @override
   Widget build(BuildContext context) => const SizedBox.shrink();
 }

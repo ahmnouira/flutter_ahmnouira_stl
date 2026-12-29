@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' show BuildContext, Widget;
+import 'package:flutter/widgets.dart' show BuildContext, Widget;
 
 import 'app_text_stl.dart';
 
