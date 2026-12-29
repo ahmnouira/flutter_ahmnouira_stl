@@ -1,7 +1,11 @@
-import 'package:ahmnouira_stl/src/app_button_stl.dart';
+import 'app_button_stl.dart';
 
+/// Contract for a labelled button with a loading state.
 abstract class AppButtonTextStl extends AppButtonStl {
+  /// The button label.
   final String text;
+
+  /// Whether the button is in a loading state.
   final bool loading;
 
   const AppButtonTextStl({

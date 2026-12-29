@@ -1,7 +1,10 @@
 name: ahmnouira_stl
-description: "A new Flutter package project."
+description: >-
+  Predefined widget-prop contracts for Flutter. Extend an App*Stl contract to
+  create consistent widgets faster without redefining their props.
 version: 0.0.1
-homepage:
+repository: https://github.com/ahmnouira/flutter_ahmnouira_stl
+issue_tracker: https://github.com/ahmnouira/flutter_ahmnouira_stl/issues
 
 environment:
   sdk: ^3.13.7

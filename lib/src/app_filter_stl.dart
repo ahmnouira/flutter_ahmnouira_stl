@@ -1,6 +1,8 @@
 import 'app_select_stl.dart';
 
+/// Contract for a single filter control.
 abstract class AppFilterStl extends AppSelectStl {
+  /// The filter value.
   final String filter;
 
   const AppFilterStl({

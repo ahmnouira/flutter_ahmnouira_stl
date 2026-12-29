@@ -1,10 +1,20 @@
-import 'package:flutter/cupertino.dart';
+import 'package:flutter/cupertino.dart' show StatefulWidget;
 
+/// Contract for a password input field.
 abstract class AppPasswordFieldStf extends StatefulWidget {
-  final Function(String value) onChange;
+  /// Callback invoked with the current password value.
+  final void Function(String value) onChange;
+
+  /// Whether to show a label.
   final bool showLabel;
+
+  /// Placeholder/hint text.
   final String? placeholder;
+
+  /// Label text.
   final String? label;
+
+  /// Initial value of the field.
   final String? value;
 
   const AppPasswordFieldStf({
