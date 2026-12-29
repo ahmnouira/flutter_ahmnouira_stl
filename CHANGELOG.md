@@ -1,3 +1,8 @@
+## 0.0.2
+
+- Add an example app under `example/` demonstrating how to extend the
+  `App*Stl` prop contracts.
+
 ## 0.0.1
 
 - Initial release.
