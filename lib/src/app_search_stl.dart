@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+/// Contract for a search widget. Use [AppSearchStl.tab] for tab variants.
 abstract class AppSearchStl extends StatelessWidget {
   final String? search;
   final bool page;

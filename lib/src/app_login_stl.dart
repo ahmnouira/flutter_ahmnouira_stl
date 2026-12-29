@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart' show StatelessWidget;
 
+/// Contract for a login screen widget.
 abstract class AppLoginStl extends StatelessWidget {
   final String error;
   final bool isLogin;

@@ -12,12 +12,17 @@ repeating boilerplate.
 
 ## Features
 
-- Typography: `AppTextStl`, `AppTitleStl`.
-- Inputs: `AppTextChangeStl`, `AppPasswordFieldStf`.
-- Buttons & actions: `AppButtonStl`, `AppButtonTextStl`, `AppTapStl`,
-  `AppEditStl`, `AppUdStl`, `AppAlertStl`.
-- Selection & toggles: `AppSelectStl`, `AppFilterStl`, `AppFiltersStl`,
-  `AppSwitchStl`, `AppChangeStl`, `AppChangeBoolStl`.
+- Typography: `AppTextStl`, `AppTitleStl`, `AppTextColorStl`,
+  `AppUpperTextStl`, `AppLabelStl`.
+- Inputs and auth: `AppTextChangeStl`, `AppPasswordFieldStf`,
+  `AppAuthFieldsStl`, `AppLoginStl`.
+- Buttons and actions: `AppButtonStl`, `AppButtonTextStl`,
+  `AppButtonLoadingStl`, `AppButtonSizeStl`, `AppSearchButtonStl`,
+  `AppSubmittingStl`, `AppTapStl`, `AppEditStl`, `AppUdStl`, `AppAlertStl`.
+- Selection and toggles: `AppSelectStl`, `AppFilterStl`, `AppFiltersStl`,
+  `AppDropdownStl`, `AppCheckboxStl`, `AppSwitchStl`, `AppChangeStl`,
+  `AppChangeBoolStl`.
+- Search: `AppSearchStl`, `AppUsersSearchStl`.
 - Avatars: `AppAvatarStl`, `AppAvatarLoadingStl`.
 - Navigation: `AppBottomBarStl`, `AppMainTabStl`,
   `AppBottomNavigatorItem`.
@@ -28,7 +33,7 @@ Add the dependency to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  ahmnouira_stl: ^0.0.1
+  ahmnouira_stl: ^0.0.3
 ```
 
 Then run `flutter pub get`.

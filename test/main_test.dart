@@ -149,6 +149,107 @@ void main() {
       expect(widget.selected, 'All');
     });
   });
+
+  group('AppAuthFieldsStl', () {
+    test('predefines email and password controllers', () {
+      final widget = _AuthFields(
+        email: TextEditingController(),
+        password: TextEditingController(),
+      );
+      expect(widget.email, isNotNull);
+      expect(widget.password, isNotNull);
+    });
+  });
+
+  group('AppButtonLoadingStl', () {
+    test('predefines loading prop', () {
+      final widget = _ButtonLoading(loading: true);
+      expect(widget.loading, isTrue);
+    });
+  });
+
+  group('AppCheckboxStl', () {
+    test('predefines checked and onChanged props', () {
+      bool? reported;
+      final widget = _Checkbox(
+        checked: true,
+        onChanged: ({required bool checked}) => reported = checked,
+      );
+      expect(widget.checked, isTrue);
+      widget.onChanged(checked: false);
+      expect(reported, isFalse);
+    });
+  });
+
+  group('AppDropdownStl', () {
+    test('predefines dropdown props', () {
+      dynamic selected;
+      final widget = _Dropdown(user: 'A', onSelect: (v) => selected = v);
+      expect(widget.user, 'A');
+      expect(widget.smaller, isFalse);
+      expect(widget.last, isFalse);
+      widget.onSelect!('B');
+      expect(selected, 'B');
+    });
+  });
+
+  group('AppLabelStl', () {
+    test('predefines label prop', () {
+      const widget = _Label(label: 'Name');
+      expect(widget.label, 'Name');
+    });
+  });
+
+  group('AppLoginStl', () {
+    test('predefines login props', () {
+      var submitted = false;
+      final widget = _Login(
+        error: '',
+        submitting: false,
+        onSubmit: () => submitted = true,
+      );
+      expect(widget.isLogin, isTrue);
+      widget.onSubmit();
+      expect(submitted, isTrue);
+    });
+  });
+
+  group('AppSearchStl', () {
+    test('predefines search props', () {
+      const widget = _Search();
+      expect(widget.page, isTrue);
+      expect(widget.fromTop, isFalse);
+    });
+  });
+
+  group('AppSubmittingStl', () {
+    test('predefines submit props via default constructor', () {
+      var submitted = false;
+      final widget = _Submitting(
+        onSubmit: () => submitted = true,
+        submitting: true,
+      );
+      expect(widget.submitting, isTrue);
+      widget.onSubmit!();
+      expect(submitted, isTrue);
+    });
+  });
+
+  group('AppTextColorStl', () {
+    test('predefines text and color props', () {
+      const widget = _TextColor(text: 'Hi', color: Colors.red);
+      expect(widget.text, 'Hi');
+      expect(widget.color, Colors.red);
+    });
+  });
+
+  group('AppUpperTextStl', () {
+    test('predefines text and upper props', () {
+      const widget = _UpperText(text: 'Hi');
+      expect(widget.text, 'Hi');
+      expect(widget.upper, isTrue);
+    });
+  });
 }
 
 void _noop(String _) {}
@@ -186,6 +287,70 @@ class _Filters extends AppFiltersStl {
     required super.selected,
     required super.onChanged,
   });
+  @override
+  Widget build(BuildContext context) => const SizedBox.shrink();
+}
+
+class _AuthFields extends AppAuthFieldsStl {
+  const _AuthFields({required super.email, required super.password});
+  @override
+  Widget build(BuildContext context) => const SizedBox.shrink();
+}
+
+class _ButtonLoading extends AppButtonLoadingStl {
+  const _ButtonLoading({required super.loading});
+  @override
+  Widget build(BuildContext context) => const SizedBox.shrink();
+}
+
+class _Checkbox extends AppCheckboxStl {
+  const _Checkbox({required super.checked, required super.onChanged});
+  @override
+  Widget build(BuildContext context) => const SizedBox.shrink();
+}
+
+class _Dropdown extends AppDropdownStl {
+  const _Dropdown({required super.user, super.onSelect});
+  @override
+  Widget build(BuildContext context) => const SizedBox.shrink();
+}
+
+class _Label extends AppLabelStl {
+  const _Label({required super.label});
+  @override
+  Widget build(BuildContext context) => const SizedBox.shrink();
+}
+
+class _Login extends AppLoginStl {
+  const _Login({
+    required super.error,
+    required super.submitting,
+    required super.onSubmit,
+  });
+  @override
+  Widget build(BuildContext context) => const SizedBox.shrink();
+}
+
+class _Search extends AppSearchStl {
+  const _Search();
+  @override
+  Widget build(BuildContext context) => const SizedBox.shrink();
+}
+
+class _Submitting extends AppSubmittingStl {
+  const _Submitting({super.onSubmit, super.submitting});
+  @override
+  Widget build(BuildContext context) => const SizedBox.shrink();
+}
+
+class _TextColor extends AppTextColorStl {
+  const _TextColor({required super.text, super.color});
+  @override
+  Widget build(BuildContext context) => const SizedBox.shrink();
+}
+
+class _UpperText extends AppUpperTextStl {
+  const _UpperText({required super.text});
   @override
   Widget build(BuildContext context) => const SizedBox.shrink();
 }

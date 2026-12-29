@@ -1,3 +1,11 @@
+## 0.0.3
+
+- Add reusable prop contracts for auth fields, buttons, checkbox/dropdown,
+  labels, login, search, submitting state, and text styling.
+- Export all contracts through the public library barrel.
+- Fix the `AppSubmittingStl` default constructor and use relative imports
+  between library files.
+
 ## 0.0.2
 
 - Add an example app under `example/` demonstrating how to extend the

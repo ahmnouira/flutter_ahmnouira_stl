@@ -1,6 +1,8 @@
-import 'package:ahmnouira_stl/ahmnouira_stl.dart' show AppTextStl;
 import 'package:flutter/material.dart';
 
+import 'app_text_stl.dart';
+
+/// Contract for coloured text.
 abstract class AppTextColorStl extends AppTextStl {
   final Color? color;
   const AppTextColorStl({super.key, required super.text, this.color});

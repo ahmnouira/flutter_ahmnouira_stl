@@ -1,6 +1,8 @@
-import 'package:ahmnouira_stl/ahmnouira_stl.dart';
 import 'package:flutter/material.dart' show Color, Gradient;
 
+import 'app_button_text_stl.dart';
+
+/// Contract for a styled labelled button.
 abstract class AppSearchButtonStl extends AppButtonTextStl {
   final Color? bgColor;
   final Gradient? gradient;

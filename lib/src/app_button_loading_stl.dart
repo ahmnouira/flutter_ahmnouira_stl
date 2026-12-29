@@ -1,5 +1,6 @@
-import 'package:ahmnouira_stl/ahmnouira_stl.dart';
+import 'app_button_stl.dart';
 
+/// Contract for a button with a loading state.
 abstract class AppButtonLoadingStl extends AppButtonStl {
   final bool loading;
 

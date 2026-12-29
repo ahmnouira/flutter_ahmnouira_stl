@@ -1,5 +1,6 @@
-import 'package:ahmnouira_stl/ahmnouira_stl.dart';
+import 'app_text_stl.dart';
 
+/// Contract for uppercase (or case-preserving) text.
 abstract class AppUpperTextStl extends AppTextStl {
   final bool upper;
   const AppUpperTextStl({super.key, required super.text, this.upper = true});
