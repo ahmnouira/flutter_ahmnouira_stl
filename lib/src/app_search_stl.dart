@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart';
+import 'app_stl.dart';
 
 /// Contract for a search widget. Use [AppSearchStl.tab] for tab variants.
-abstract class AppSearchStl extends StatelessWidget {
+abstract class AppSearchStl extends AppStl {
   final String? search;
   final bool page;
   final bool fromTop;

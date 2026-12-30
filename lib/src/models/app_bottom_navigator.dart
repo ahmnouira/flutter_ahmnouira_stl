@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' show Widget;
+import 'package:flutter/widgets.dart' show Widget;
 
 /// An item used by bottom-navigation contracts.
 class AppBottomNavigatorItem {

@@ -1,3 +1,9 @@
+## 0.0.6
+
+- Add prop contracts for delete buttons, dialogs, image collections, and sites.
+- Standardize widget contracts on the shared `AppStl` base and export the new
+  contracts from the public barrel.
+
 ## 0.0.5
 
 - Add prop contracts for async actions, autocomplete, child composition, error

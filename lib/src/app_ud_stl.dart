@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart' show StatelessWidget;
+import 'app_stl.dart';
 
 /// Contract for update/delete action widgets.
-abstract class AppUdStl extends StatelessWidget {
+abstract class AppUdStl extends AppStl {
   /// Callback invoked when the update action is triggered.
   final void Function()? onEdit;
 

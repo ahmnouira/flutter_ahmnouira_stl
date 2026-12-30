@@ -14,13 +14,14 @@ repeating boilerplate.
 
 - Typography: `AppTextStl`, `AppTitleStl`, `AppSubTitleStl`, `AppTextColorStl`,
   `AppUpperTextStl`, `AppLabelStl`.
-- Composition and states: `AppChildStl`, `AppErrorStl`, `AppActionStl`.
+- Composition and states: `AppChildStl`, `AppErrorStl`, `AppActionStl`,
+  `AppDialogBaseStl`, `AppImagesStl`, `AppSitesStl`.
 - Inputs and auth: `AppTextChangeStl`, `AppAutocompleteStl`,
   `AppAutocompleteFieldStl`, `AppAuthFieldsStl`, `AppLoginStl`.
 - Buttons and actions: `AppButtonStl`, `AppButtonTextStl`,
   `AppButtonLoadingStl`, `AppButtonSizeStl`, `AppSearchButtonStl`,
   `AppSubmittingStl`, `AppTapStl`, `AppTapValueStl`, `AppEditStl`, `AppUdStl`,
-  `AppAlertStl`.
+  `AppButtonDeleteStl`, `AppAlertStl`.
 - Selection and toggles: `AppSelectStl`, `AppFilterStl`, `AppFiltersStl`,
   `AppDropdownStl`, `AppCheckboxStl`, `AppSwitchStl`, `AppChangeStl`,
   `AppChangeBoolStl`.
@@ -35,7 +36,7 @@ Add the dependency to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  ahmnouira_stl: ^0.0.5
+  ahmnouira_stl: ^0.0.6
 ```
 
 Then run `flutter pub get`.

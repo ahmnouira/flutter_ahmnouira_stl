@@ -1,7 +1,7 @@
-import 'package:flutter/widgets.dart';
+import 'app_stl.dart';
 
 /// Contract for a dropdown selection widget.
-abstract class AppDropdownStl extends StatelessWidget {
+abstract class AppDropdownStl extends AppStl {
   final dynamic item;
   final String user;
   final bool smaller;

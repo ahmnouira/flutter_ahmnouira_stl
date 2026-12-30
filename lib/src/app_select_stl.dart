@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart' show StatelessWidget;
+import 'app_stl.dart';
 
 /// Contract for a single-select widget.
-abstract class AppSelectStl extends StatelessWidget {
+abstract class AppSelectStl extends AppStl {
   /// The currently selected value.
   final String selected;
 

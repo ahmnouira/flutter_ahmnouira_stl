@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' show StatelessWidget;
+import 'package:flutter/widgets.dart' show StatelessWidget;
 
 /// Base contract shared by every `App*Stl` widget.
 ///

@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart' show StatelessWidget;
+import 'app_stl.dart';
 
 /// Contract for a boolean value that can be changed.
-abstract class AppChangeBoolStl extends StatelessWidget {
+abstract class AppChangeBoolStl extends AppStl {
   /// The current boolean value.
   final bool value;
 

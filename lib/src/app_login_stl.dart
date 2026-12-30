@@ -1,7 +1,7 @@
-import 'package:flutter/widgets.dart' show StatelessWidget;
+import 'app_stl.dart';
 
 /// Contract for a login screen widget.
-abstract class AppLoginStl extends StatelessWidget {
+abstract class AppLoginStl extends AppStl {
   final String error;
   final bool isLogin;
   final bool submitting;

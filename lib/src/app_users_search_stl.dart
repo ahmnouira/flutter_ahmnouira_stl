@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart';
+import 'app_stl.dart';
 
 /// Contract for a users search widget.
-abstract class AppUsersSearchStl extends StatelessWidget {
+abstract class AppUsersSearchStl extends AppStl {
   final String field;
   final bool byName;
 

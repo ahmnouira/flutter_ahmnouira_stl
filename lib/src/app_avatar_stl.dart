@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart' show StatelessWidget;
+import 'app_stl.dart';
 
 /// Contract for an avatar widget.
-abstract class AppAvatarStl extends StatelessWidget {
+abstract class AppAvatarStl extends AppStl {
   /// Diameter of the avatar.
   final double size;
 

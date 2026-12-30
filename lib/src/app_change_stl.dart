@@ -1,7 +1,7 @@
-import 'package:flutter/widgets.dart' show StatelessWidget;
+import 'app_stl.dart';
 
 /// Contract for a value that can be changed.
-abstract class AppChangeStl extends StatelessWidget {
+abstract class AppChangeStl extends AppStl {
   /// The current value.
   final String value;
 

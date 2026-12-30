@@ -1,7 +1,7 @@
-import 'package:flutter/widgets.dart' show StatelessWidget;
+import 'app_stl.dart';
 
 /// Contract for an edit action widget.
-abstract class AppEditStl extends StatelessWidget {
+abstract class AppEditStl extends AppStl {
   /// Callback invoked when the edit action is triggered.
   final void Function()? onEdit;
 
