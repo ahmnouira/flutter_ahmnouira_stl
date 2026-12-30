@@ -1,3 +1,10 @@
+## 0.0.5
+
+- Add prop contracts for async actions, autocomplete, child composition, error
+  states, subtitles, and taps carrying a value.
+- Export the new contracts from the public library barrel.
+- Use relative imports between internal library files.
+
 ## 0.0.4
 
 - Clarify that the package provides prop contracts, not prebuilt UI widgets.

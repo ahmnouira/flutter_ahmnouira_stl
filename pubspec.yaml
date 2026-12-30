@@ -3,7 +3,7 @@ description: >-
   Reusable abstract Flutter widget prop contracts for buttons, inputs,
   navigation, and controls. Extend a contract to inherit common props and
   implement your own UI.
-version: 0.0.4
+version: 0.0.5
 repository: https://github.com/ahmnouira/flutter_ahmnouira_stl
 issue_tracker: https://github.com/ahmnouira/flutter_ahmnouira_stl/issues
 

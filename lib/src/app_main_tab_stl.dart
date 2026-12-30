@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart' show StatelessWidget;
+import 'app_stl.dart';
 
 /// Contract for a main tab scaffold.
-abstract class AppMainTabStl extends StatelessWidget {
+abstract class AppMainTabStl extends AppStl {
   /// Whether pages are rendered with a [PageView]-based approach.
   final bool usePageView;
 

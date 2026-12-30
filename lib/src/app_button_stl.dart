@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' show StatelessWidget, VoidCallback;
+import 'package:flutter/widgets.dart' show StatelessWidget, VoidCallback;
 
 /// Base contract for button widgets.
 abstract class AppButtonStl extends StatelessWidget {

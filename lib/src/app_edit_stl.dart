@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' show StatelessWidget;
+import 'package:flutter/widgets.dart' show StatelessWidget;
 
 /// Contract for an edit action widget.
 abstract class AppEditStl extends StatelessWidget {

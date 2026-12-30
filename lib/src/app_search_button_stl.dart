@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' show Color, Gradient;
+import 'package:flutter/widgets.dart' show Color, Gradient;
 
 import 'app_button_text_stl.dart';
 
